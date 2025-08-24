@@ -1,0 +1,17 @@
+# Python venvs
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Django extras (optional)
+db.sqlite3
+/media/
+staticfiles/
+
